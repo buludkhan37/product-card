@@ -2,6 +2,7 @@ export class Modal {
     constructor(modalId, buttonId, shouldCloseOnOverlay) {
         this.modal = document.getElementById(modalId);
         this.overlay = document.getElementById('overlay');
+        this.shouldCloseOnOverlay = shouldCloseOnOverlay;
         this.#initOpen(buttonId);
         this.#initClose(shouldCloseOnOverlay);
     }
