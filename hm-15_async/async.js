@@ -3,7 +3,6 @@ const container = document.getElementById('users-container');
 const deleteAllUsersBtn = document.getElementById('delete-all');
 const resetAllUsersBtn = document.getElementById('restore-all');
 
-
 function setLoading(isLoading) {
     deleteAllUsersBtn.disabled = isLoading;
     resetAllUsersBtn.disabled = isLoading;
@@ -39,9 +38,7 @@ async function getUsers() {
 
 deleteAllUsersBtn.addEventListener('click', () => {
     const emptyUsers = [];
-
     localStorage.setItem('users', JSON.stringify(emptyUsers));
-
     rendererUsers(emptyUsers);
 });
 
@@ -89,32 +86,32 @@ resetAllUsersBtn.addEventListener('click', async () => {
 function rendererUsers(users) {
     container.innerHTML = '';
 
-    users.forEach(element => {
-        const div = document.createElement('div');
+    users.forEach(user => {
+        const userCard = document.createElement('div');
 
-        div.innerHTML = `
-            <h2>${element.name} ${element.surname}</h2>
-            <p>ID: ${element.id}</p>
-            <p>Возраст: ${element.age}</p>
-            <p>Email: ${element.email}</p>
-            <p>Город: ${element.city}</p>
+        userCard.innerHTML = `
+            <h2>${user.name} ${user.surname}</h2>
+            <p>ID: ${user.id}</p>
+            <p>Возраст: ${user.age}</p>
+            <p>Email: ${user.email}</p>
+            <p>Город: ${user.city}</p>
 
             <button>Удалить пользователя</button>
         `;
 
-        const button = div.querySelector('button');
+        const deleteUserBtn = userCard.querySelector('button');
 
-        button.addEventListener('click', () => {
-            const updatedUsers = deleteUser(users, element.id);
+        deleteUserBtn.addEventListener('click', () => {
+            const updatedUsers = deleteUser(users, user.id);
 
             localStorage.setItem('users', JSON.stringify(updatedUsers));
 
             rendererUsers(updatedUsers);
         });
 
-        div.classList.add('user-card');
+        userCard.classList.add('user-card');
 
-        container.appendChild(div);
+        container.appendChild(userCard);
     });
 }
 
