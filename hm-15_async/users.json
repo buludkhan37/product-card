@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Bulud",
+        "surname": "Khan",
+        "email": "mastermind@mail.ru",
+        "age": 31,
+        "city": "Kazan"
+    },
+    {
+        "id": 2,
+        "name": "Timur",
+        "surname": "Ivanov",
+        "email": "timaaaIvan@mail.ru",
+        "age": 22,
+        "city": "Moscow"
+    },
+    {
+        "id": 3,
+        "name": "Vlad",
+        "surname": "Nevskiy",
+        "email": "nevskiy.vlad@mail.ru",
+        "age": 33,
+        "city": "Samara"
+    },
+    {
+        "id": 4,
+        "name": "Kirill",
+        "surname": "Luganov",
+        "email": "luganovKir@mail.ru",
+        "age": 36,
+        "city": "Perm"
+    },
+    {
+        "id": 5,
+        "name": "Maria",
+        "surname": "Kanaeva",
+        "email": "mashakanasha@mail.ru",
+        "age": 31,
+        "city": "Voronezh"
+    },
+    {
+        "id": 6,
+        "name": "Dmitriy",
+        "surname": "Kablukov",
+        "email": "dima.kablukov37@mail.ru",
+        "age": 32,
+        "city": "Moscow"
+    }
+]
